@@ -1,59 +1,62 @@
-# Hi, I'm Akash Jadhav
+# Hi, I'm Akash Jadhav 👋
 
-### M.Sc. Data Science & Big Data Analytics | AI/ML | Data Engineering
+### M.Sc. Data Science | Aspiring AI/ML Engineer | GenAI & Data Engineering
 
-Pune, Maharashtra, India
+📍 Pune, Maharashtra, India
 
-I'm a Computer Science graduate currently pursuing an M.Sc. in Data Science & Big Data Analytics at MIT World Peace University. I'm interested in building practical solutions using Artificial Intelligence, Machine Learning, and Data Engineering.
+I'm a Computer Science graduate currently pursuing an M.Sc. in Data Science & Big Data Analytics at MIT World Peace University.
 
-I enjoy working with data, developing predictive models, exploring intelligent systems, and transforming complex datasets into meaningful insights through technology.
-
-My focus is on building end-to-end projects that solve real-world problems and create measurable impact.
+I build practical technology solutions using Python, Artificial Intelligence, Machine Learning, Generative AI and Data Engineering. My interests include developing intelligent applications, predictive models and end-to-end data-driven systems that solve real-world problems.
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-- 🎓 Pursuing M.Sc. Data Science & Big Data Analytics at MIT-WPU, Pune
-- 🎓 B.Sc. Computer Science (Honours), MIT-WPU
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI
-- 📊 Experience in business analytics, SQL, reporting and dashboard development
-- 💻 Building projects in Machine Learning, Computer Vision and Data Analytics
-- 🤝 Student Placement Coordinator at MIT-WPU
-- 🌱 Currently expanding my knowledge of Machine Learning, Cloud Technologies and Data Engineering
+- 🎓 Pursuing M.Sc. Data Science & Big Data Analytics at MIT-WPU, Pune.
+- 🎓 B.Sc. Computer Science (Honours), MIT-WPU.
+- 🤖 Interested in AI, Machine Learning, Deep Learning and Generative AI.
+- 📊 Experience in Business Analytics, SQL, reporting and dashboard development.
+- 💻 Building projects in Machine Learning, Computer Vision and Data Analytics.
+- 🤝 Student Placement Coordinator at MIT-WPU.
+- 🌱 Continuously learning AI Engineering, Cloud Technologies and Data Engineering.
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-**Programming & Databases**
+**Programming Languages**
 - Python, SQL, R, JavaScript
-- MySQL, PostgreSQL, SQLite
 
-**AI & Machine Learning**
+**AI, Machine Learning & Deep Learning**
 - Scikit-learn, Pandas, NumPy
 - Machine Learning, Deep Learning
 - Computer Vision, YOLOv8, OpenCV
 - Feature Engineering, Model Evaluation
 
+**Generative AI**
+- Google Gemini AI
+- LLM Integration
+- AI-powered Applications
+
 **Data Analytics & Visualization**
 - Exploratory Data Analysis (EDA)
 - Statistical Analysis, Data Cleaning
 - Microsoft Excel, Power BI, Tableau
-- DAX, Power Query
+- DAX, Power Query, Plotly
 
-**Data Engineering**
+**Databases & Data Engineering**
+- MySQL, PostgreSQL, SQLite
 - ETL Concepts, Data Modeling
 - Data Pipelines, SQL Optimization
 
 **Development & Tools**
-- Flask, Streamlit, React.js, Next.js
-- HTML, CSS, Tailwind CSS
+- Flask, FastAPI, Streamlit
+- React.js, Next.js, Tailwind CSS
 - Git, GitHub, VS Code, Postman
 
 ---
 
-## Experience
+## 💼 Experience
 
 ### Business Analyst Intern
 **Aspire Knowledge & Skills India Pvt. Ltd. | Pune**
@@ -74,10 +77,12 @@ My focus is on building end-to-end projects that solve real-world problems and c
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 1. GraphShield AI – Graph-Based Fraud Detection
-**Python | NetworkX | Machine Learning | XGBoost | Streamlit**
+**Python | NetworkX | PyTorch Geometric | Machine Learning | XGBoost**
+
+[View Repository](https://github.com/datasnitch/GraphShieldAI)
 
 - Developed a graph-based financial fraud detection system using transaction network analysis.
 - Analyzed transaction relationships to identify suspicious patterns and potential fraud rings.
@@ -88,6 +93,8 @@ My focus is on building end-to-end projects that solve real-world problems and c
 ### 2. AI Pothole Detection System
 **Python | YOLOv8 | OpenCV | Flask**
 
+[View Repository](https://github.com/datasnitch/AI-Pothole-Detection-System)
+
 - Developed a computer vision application for detecting potholes and road-related defects.
 - Used YOLOv8 for object detection and OpenCV for image processing.
 - Built a Flask-based interface for interacting with the detection system.
@@ -96,27 +103,35 @@ My focus is on building end-to-end projects that solve real-world problems and c
 ### 3. E-commerce Sales Intelligence
 **Python | SQL | SQLite | Flask | Data Analytics**
 
+[View Repository](https://github.com/datasnitch/Ecommerce-Sales-Intelligence)
+
 - Developed a sales analytics application using structured e-commerce datasets.
 - Designed a SQLite database to manage customers, products, orders and order items.
 - Analyzed sales performance and business metrics.
 - Built an interactive Flask dashboard for exploring sales insights.
 
 ### 4. AI Enterprise Intelligence Platform
-**Python | Streamlit | Plotly | Machine Learning | Generative AI**
+**Python | Streamlit | Plotly | Machine Learning | Gemini AI**
+
+[View Repository](https://github.com/datasnitch/Ai-Enterprise-Intelligence-Platform)
 
 - Developed an AI-powered business analytics and decision-support platform.
 - Combined data analytics, machine learning and interactive visualizations.
-- Explored integration with Google Gemini AI for intelligent business insights.
+- Explored Google Gemini AI integration for intelligent business insights.
 
 ### 5. Operational Performance Analytics Dashboard
-**Data Analytics | Dashboarding | Business Intelligence**
+**Data Analytics | Business Intelligence | Dashboarding**
+
+[View Repository](https://github.com/datasnitch/Operational-Performance-Analytics-Dashboard)
 
 - Developed a dashboard focused on operational performance analysis.
-- Organized key performance indicators to support business monitoring.
-- Presented analytical insights through interactive visualizations.
+- Organized key performance indicators for business monitoring.
+- Presented analytical insights through visualizations.
 
 ### 6. Electric Vehicle Adoption Analysis
 **Tableau | Excel | Data Visualization**
+
+[View Repository](https://github.com/datasnitch/EV-Adoption-Analysis-Dashboard)
 
 - Created an interactive dashboard to explore electric vehicle adoption trends.
 - Analyzed geographical distribution, vehicle categories and manufacturers.
@@ -124,7 +139,17 @@ My focus is on building end-to-end projects that solve real-world problems and c
 
 ---
 
-## Certifications & Professional Learning
+## 🎓 Education
+
+**M.Sc. Data Science & Big Data Analytics**  
+MIT World Peace University, Pune
+
+**B.Sc. Computer Science (Honours)**  
+MIT World Peace University, Pune
+
+---
+
+## 📜 Certifications & Professional Learning
 
 - IBM – Python for Data Science, AI & Development
 - IBM – Data Analysis with Python
@@ -134,23 +159,34 @@ My focus is on building end-to-end projects that solve real-world problems and c
 
 ---
 
-## Areas of Interest
+## 🎯 Areas of Interest
 
-- Artificial Intelligence & Generative AI
-- Machine Learning Engineering
-- Data Engineering
-- Data Science & Predictive Analytics
-- Business Intelligence & Analytics Engineering
-
----
-
-## Connect With Me
-
-- **Email:** acjadhav1504@gmail.com
-- **LinkedIn:** [Akash Jadhav](https://www.linkedin.com/in/akash-jadhav6815/)
-- **GitHub:** [datasnitch](https://github.com/datasnitch)
-- **Portfolio:** [Personal Portfolio](https://akash-jadhavportfolio.netlify.app/)
+- Artificial Intelligence & Machine Learning
+- Generative AI & Large Language Models
+- AI/ML Engineering
+- Data Engineering & Data Pipelines
+- Deep Learning & Computer Vision
+- Predictive Analytics
 
 ---
 
-*Building intelligent systems, learning continuously, and turning data into meaningful solutions.*
+## 🌱 Currently Learning
+
+- Advanced Machine Learning & Deep Learning
+- Generative AI and LLM Applications
+- AI Engineering and Model Deployment
+- Cloud Computing and Data Engineering
+- MLOps and Production AI Systems
+
+---
+
+## 🤝 Connect With Me
+
+- 📧 **Email:** acjadhav1504@gmail.com
+- 💼 **LinkedIn:** [Akash Jadhav](https://www.linkedin.com/in/akash-jadhav6815/)
+- 💻 **GitHub:** [@datasnitch](https://github.com/datasnitch)
+- 🌐 **Portfolio:** [Personal Portfolio](https://akash-jadhavportfolio.netlify.app/)
+
+---
+
+⭐ *Building intelligent systems, solving real-world problems, and learning continuously.*
